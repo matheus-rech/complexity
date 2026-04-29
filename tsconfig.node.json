@@ -3,8 +3,14 @@
     "composite": true,
     "module": "ESNext",
     "moduleResolution": "Node",
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
   },
-  "files": ["vite.config.ts"],
-  "include": ["./vite-plugins/**/*.ts"]
+  "files": [
+    "vite.config.ts"
+  ],
+  "include": [
+    "./vite-plugins/**/*.ts"
+  ]
 }
